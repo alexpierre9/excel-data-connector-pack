@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "title": "Q1 Sales Report",
+    "status": "completed",
+    "amount": 12500.00,
+    "date": "2026-01-31",
+    "category": "Sales"
+  },
+  {
+    "id": 2,
+    "userId": 1,
+    "title": "Marketing Campaign ROI",
+    "status": "in_progress",
+    "amount": 3400.00,
+    "date": "2026-02-15",
+    "category": "Marketing"
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "title": "Vendor Payments Feb",
+    "status": "pending",
+    "amount": 7800.00,
+    "date": "2026-02-28",
+    "category": "Finance"
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "title": "Customer Satisfaction Survey",
+    "status": "completed",
+    "amount": 0,
+    "date": "2026-01-20",
+    "category": "Operations"
+  }
+]

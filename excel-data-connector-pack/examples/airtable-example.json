@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "id": "recABC123",
+      "createdTime": "2026-01-15T10:00:00.000Z",
+      "fields": {
+        "Name": "Alice Johnson",
+        "Email": "alice@example.com",
+        "Status": "Active",
+        "Revenue": 4500,
+        "Last Contact": "2026-01-10"
+      }
+    },
+    {
+      "id": "recDEF456",
+      "createdTime": "2026-01-16T11:30:00.000Z",
+      "fields": {
+        "Name": "Bob Smith",
+        "Email": "bob@example.com",
+        "Status": "Pending",
+        "Revenue": 1200,
+        "Last Contact": "2026-01-14"
+      }
+    },
+    {
+      "id": "recGHI789",
+      "createdTime": "2026-01-17T09:00:00.000Z",
+      "fields": {
+        "Name": "Carol Davis",
+        "Email": "carol@example.com",
+        "Status": "Active",
+        "Revenue": 8900,
+        "Last Contact": "2026-01-16"
+      }
+    }
+  ]
+}
